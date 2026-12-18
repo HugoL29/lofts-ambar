@@ -1,0 +1,18 @@
+# Archivos de trabajo que no se publican
+*.pdf
+propuesta-portada.html
+version-panorama.html
+.taste-skill/
+.impeccable/
+.playwright-cli/
+
+# Archivos de la version anterior (Panorama)
+css/styles.css
+css/menu.css
+js/main.js
+js/menu.js
+img/lofts/fachada.jpg
+img/lofts/fachadas-plano.jpg
+img/lofts/recamara-1.jpg
+img/lofts/recamara-2.jpg
+img/logos/logo-grupo-bravo-oscuro.png

@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Lofts Ámbar · Lofts amueblados en renta en Boca del Río, Veracruz</title>
+  <meta name="description" content="Cuatro lofts amueblados en renta en Boca del Río, Veracruz: recámara, cocina con barra, sala, baño propio, aire acondicionado y calentador. Un desarrollo de Grupo Bravo.">
+  <meta name="theme-color" content="#120d09">
+  <link rel="icon" type="image/png" href="img/logos/icono-grupo-bravo.png">
+  <link rel="preload" as="image" href="img/renders/fachada-atardecer.jpg" fetchpriority="high">
+  <script>document.documentElement.classList.add('js')</script>
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/cine.css">
+  <script src="js/cine.js" defer></script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <!-- Encabezado -->
+  <header class="cabecera" id="cabecera">
+    <a class="marca" href="#inicio" aria-label="Lofts Ámbar, inicio">
+      <img class="marca__gb" src="img/logos/logo-grupo-bravo-claro.png" width="720" height="148" alt="Grupo Bravo, Desarrollos y Proyectos">
+      <span class="marca__sep" aria-hidden="true"></span>
+      <span class="marca__nombre">Lofts Ámbar</span>
+    </a>
+    <nav class="enlaces" aria-label="Principal">
+      <a href="#recorrido">Los lofts</a>
+      <a href="#precio">Precio</a>
+      <a href="#ubicacion">Ubicación</a>
+      <a href="#preguntas">Preguntas</a>
+    </nav>
+    <a class="boton boton--chico cabecera__cta" href="#visita">Agendar visita</a>
+    <button class="menu-boton" type="button" popovertarget="menu-movil" aria-controls="menu-movil" aria-label="Abrir menú">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <div class="menu-movil" id="menu-movil" popover>
+    <div class="menu-movil__cabeza">
+      <span class="marca__nombre">Lofts Ámbar</span>
+      <button class="menu-cerrar" type="button" popovertarget="menu-movil" popovertargetaction="hide" aria-label="Cerrar menú">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <nav aria-label="Menú">
+      <a href="#recorrido">Los lofts</a>
+      <a href="#elige">Elige tu loft</a>
+      <a href="#precio">Precio</a>
+      <a href="#ubicacion">Ubicación</a>
+      <a href="#preguntas">Preguntas</a>
+      <a class="boton" href="#visita">Agendar visita</a>
+    </nav>
+  </div>
+
+  <!-- 1 · Portada -->
+  <section class="portada" id="inicio" aria-labelledby="titulo">
+    <div class="portada__foto">
+      <img src="img/renders/fachada-atardecer.jpg" width="1456" height="720"
+           alt="Render de la fachada de Lofts Ámbar al atardecer: edificio de dos niveles con esquina curva y jardinera corrida en la planta alta.">
+    </div>
+    <div class="portada__texto">
+      <h1 id="titulo">Cuatro lofts, una misma <em>calidez</em></h1>
+      <p class="portada__sub">Lofts amueblados en renta en Boca del Río, Veracruz. Tu propia cocina, tu propio baño y tu propia puerta.</p>
+      <div class="portada__acciones">
+        <a class="boton" href="#visita">Agendar visita
+          <svg class="flecha-icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="boton boton--linea" href="#recorrido">Ver los lofts</a>
+      </div>
+    </div>
+    <ul class="datos" aria-label="Datos principales">
+      <li><b class="estado">Próximamente</b><span>Entrega por confirmar</span></li>
+      <li><b>4 lofts</b><span>Amueblados, con aire acondicionado</span></li>
+      <li><b>$6,500</b><span>MXN al mes · precio provisional</span></li>
+      <li><b>1 cuadra</b><span>de las rutas Carranza Puente y Sedena</span></li>
+    </ul>
+  </section>
+
+  <main id="contenido">
+
+    <!-- 2 · Recorrido con foto fija -->
+    <section class="recorrido" id="recorrido" aria-label="Recorrido por un loft">
+      <div class="recorrido__pasos">
+        <article class="paso activo" data-foto="0">
+          <h2>Llegas y ya está listo</h2>
+          <p>Cada loft se entrega amueblado: sala, cocina con barra desayunadora y refrigerador.</p>
+        </article>
+        <article class="paso" data-foto="1">
+          <h2>Una recámara con luz</h2>
+          <p>Ventanal hacia la jardinera, clóset y aire acondicionado para el calor de Veracruz.</p>
+        </article>
+        <article class="paso" data-foto="2">
+          <h2>Todo en su lugar</h2>
+          <p>Librero y cajonera de madera, baño propio y calentador de agua.</p>
+        </article>
+      </div>
+      <div class="recorrido__fotos" aria-hidden="true">
+        <img class="activo" src="img/renders/sala-cocina.jpg" width="1536" height="672" alt="">
+        <img src="img/renders/recamara-balcon.jpg" width="2458" height="1076" alt="" loading="lazy">
+        <img src="img/renders/recamara-librero.jpg" width="1472" height="704" alt="" loading="lazy">
+        <span class="pie-foto">Renders del proyecto</span>
+      </div>
+    </section>
+
+    <!-- 3 · Qué incluye -->
+    <section class="incluye" id="incluye" aria-labelledby="incluye-titulo">
+      <h2 id="incluye-titulo" class="titulo-seccion">Qué incluye cada loft</h2>
+      <ul class="incluye__lista">
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 11V8.5A2.5 2.5 0 0 1 7.5 6h9A2.5 2.5 0 0 1 19 8.5V11"/><path d="M3 13a2 2 0 1 1 4 0v2h10v-2a2 2 0 1 1 4 0v5H3z"/><path d="M5 18v2M19 18v2"/></svg>
+          <span>Amueblado</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20V8h18v12"/><path d="M3 12h18M8 16h1M7 4h10v4H7z"/></svg>
+          <span>Cocina con barra</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6M3 15h18M3 18v2M21 18v2"/><path d="M6 10V7a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3"/></svg>
+          <span>Recámara con clóset</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16v2a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M6 12V6a2 2 0 0 1 4 0M8 19l-1 2M16 19l1 2"/></svg>
+          <span>Baño propio</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M4.5 6.5l15 11M19.5 6.5l-15 11"/><path d="M9.5 3.5 12 5l2.5-1.5M9.5 20.5 12 19l2.5 1.5"/></svg>
+          <span>Aire acondicionado</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c3 4 6 6.8 6 10.5a6 6 0 0 1-12 0C6 9.8 9 7 12 3z"/><path d="M12 17a3 3 0 0 1-3-3"/></svg>
+          <span>Calentador de agua</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><circle cx="12" cy="13" r="4.5"/><path d="M7 6.5h2"/></svg>
+          <span>Lavado compartido</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="10" r="1.8"/><circle cx="10" cy="6" r="1.8"/><circle cx="14" cy="6" r="1.8"/><circle cx="18" cy="10" r="1.8"/><path d="M12 11c-3 0-5.5 4-5.5 6a2.5 2.5 0 0 0 3 2.4c1.6-.4 3.4-.4 5 0a2.5 2.5 0 0 0 3-2.4c0-2-2.5-6-5.5-6z"/></svg>
+          <span>Mascotas pequeñas</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- 4 · Elige tu loft -->
+    <section class="elige" id="elige" aria-labelledby="elige-titulo">
+      <div class="elige__cabeza">
+        <h2 id="elige-titulo" class="titulo-seccion">Elige tu loft</h2>
+        <p>Los cuatro están en la planta alta. Toca uno en el plano para ver sus detalles.</p>
+      </div>
+      <div class="elige__cuerpo">
+        <figure class="plano" data-revelar>
+          <svg viewBox="0 0 194 148" role="img" aria-labelledby="plano-desc">
+            <title id="plano-desc">Esquema de la planta alta con la ubicación de los lofts 1, 2, 3 y 4, el balcón y el área de lavado.</title>
+            <path class="plano__contorno" d="M103 3H179V142H26Q12 142 12 128V113Z"/>
+            <path class="plano__balcon" d="M87.3 22H90.5L54 78H40.9Z"/>
+            <path class="plano__lavado" d="M148 43H179V78H148Z"/>
+            <path class="plano__loft" data-loft="1" d="M40.9 78H100V142H26Q12 142 12 128V113Z"/>
+            <path class="plano__loft" data-loft="2" d="M100 78H179V142H100Z"/>
+            <path class="plano__loft" data-loft="3" d="M103 3H118V78H54L90.5 22Z"/>
+            <path class="plano__loft" data-loft="4" d="M118 3H179V43H148V78H118Z"/>
+            <g class="plano__etiquetas" aria-hidden="true">
+              <text x="60" y="115" data-n="1">1</text>
+              <text x="139" y="115" data-n="2">2</text>
+              <text x="94" y="57" data-n="3">3</text>
+              <text x="133" y="31" data-n="4">4</text>
+              <text class="chica" x="163.5" y="62.5">Lavado</text>
+              <text class="chica" x="61" y="60" transform="rotate(-55 61 60)">Balcón</text>
+            </g>
+          </svg>
+          <figcaption>Esquema simplificado del plano de AB Arquitectura. No está a escala.</figcaption>
+        </figure>
+
+        <div class="ficha">
+          <div class="selector" role="group" aria-label="Elegir loft">
+            <button type="button" data-loft="1" aria-pressed="true">Loft 1</button>
+            <button type="button" data-loft="2" aria-pressed="false">Loft 2</button>
+            <button type="button" data-loft="3" aria-pressed="false">Loft 3</button>
+            <button type="button" data-loft="4" aria-pressed="false">Loft 4</button>
+          </div>
+          <div class="ficha__detalle" aria-live="polite">
+            <h3 class="ficha__nombre" id="ficha-nombre">Loft 1</h3>
+            <p class="ficha__donde" id="ficha-donde">En la esquina del edificio, junto a la jardinera curva.</p>
+            <ul class="ficha__iconos">
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6M3 15h18M3 18v2M21 18v2"/></svg>1 recámara</li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16v2a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M6 12V6a2 2 0 0 1 4 0"/></svg>1 baño</li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4z"/><path d="M4 9h5V4M15 20v-5h5"/></svg><span id="ficha-m2">≈ 40 m²</span></li>
+            </ul>
+            <div class="ficha__precio">
+              <p><b id="ficha-precio">$6,500</b> MXN al mes</p>
+              <p class="nota">Precio provisional. Medidas aproximadas, por confirmar.</p>
+            </div>
+            <button type="button" class="boton" id="ficha-preguntar" data-loft="1">Preguntar por el Loft 1</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 · Galería -->
+    <section class="galeria" id="galeria" aria-labelledby="galeria-titulo">
+      <div class="galeria__cabeza">
+        <h2 id="galeria-titulo" class="titulo-seccion">Así se ven por dentro</h2>
+        <div class="galeria__control">
+          <p class="galeria__cuenta" aria-live="polite"><span id="gal-actual">1</span> / <span id="gal-total">6</span></p>
+          <button class="circulo" type="button" data-gal="prev" aria-label="Imagen anterior" aria-controls="gal-pista">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+          </button>
+          <button class="circulo" type="button" data-gal="next" aria-label="Imagen siguiente" aria-controls="gal-pista">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+      </div>
+      <ul class="galeria__pista" id="gal-pista" tabindex="0" aria-label="Imágenes de Lofts Ámbar">
+        <li><figure><img src="img/renders/recamara-balcon.jpg" width="2458" height="1076" loading="lazy" alt="Render de recámara con cabecera de madera, mesa redonda, silla y ventanal hacia una jardinera con flores."><figcaption>Recámara con ventanal</figcaption></figure></li>
+        <li><figure><img src="img/renders/sala-cocina.jpg" width="1536" height="672" loading="lazy" alt="Render de la sala con sillón verde, mesa de centro y cocina con barra de cuatro bancos."><figcaption>Sala y cocina</figcaption></figure></li>
+        <li><figure><img src="img/lofts/cocina.jpg" width="1600" height="1277" loading="lazy" alt="Render de la cocina: gabinetes de madera, repisas abiertas, refrigerador de dos puertas y barra desayunadora."><figcaption>Cocina con barra desayunadora</figcaption></figure></li>
+        <li><figure><img src="img/renders/recamara-librero.jpg" width="1472" height="704" loading="lazy" alt="Render de recámara con librero y cajonera de madera, televisión en el muro y ventanal."><figcaption>Recámara con librero</figcaption></figure></li>
+        <li><figure><img src="img/renders/fachada-dia.jpg" width="1456" height="720" loading="lazy" alt="Render de la fachada de día: planta alta con jardinera corrida y ventanas con marco negro."><figcaption>Fachada de día</figcaption></figure></li>
+        <li><figure><img src="img/renders/fachada-atardecer.jpg" width="1456" height="720" loading="lazy" alt="Render de la fachada al atardecer con la esquina curva del edificio."><figcaption>Fachada al atardecer</figcaption></figure></li>
+      </ul>
+      <p class="nota galeria__nota">Imágenes de proyecto (renders). El acabado final puede variar.</p>
+    </section>
+
+    <!-- 6 · Precio y condiciones (superficie clara) -->
+    <section class="precio" id="precio" aria-labelledby="precio-titulo">
+      <div class="precio__interior">
+        <div class="precio__cifra">
+          <h2 id="precio-titulo" class="titulo-seccion">Precio</h2>
+          <p class="cifra"><span class="cifra__num">$6,500</span><span class="cifra__per">MXN al mes</span></p>
+          <p class="precio__aviso">Precio provisional por loft. Puede cambiar antes de la entrega.</p>
+          <a class="boton boton--oscuro" href="#visita">Agendar visita</a>
+        </div>
+        <dl class="condiciones">
+          <div><dt>Incluye</dt><dd>Mantenimiento</dd></div>
+          <div><dt>Servicios</dt><dd>Agua, luz e internet se pagan aparte</dd></div>
+          <div><dt>Amueblado</dt><dd>Sí</dd></div>
+          <div><dt>Mascotas</dt><dd>Pequeñas, sí</dd></div>
+          <div><dt>Estacionamiento</dt><dd>No hay</dd></div>
+          <div><dt>Requisitos de contrato</dt><dd><span class="pendiente">Por confirmar</span></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- 7 · Para quién -->
+    <section class="para" id="para-ti" aria-labelledby="para-titulo">
+      <div class="para__foto" aria-hidden="true">
+        <img src="img/renders/fachada-dia.jpg" width="1456" height="720" loading="lazy" alt="">
+      </div>
+      <div class="para__texto">
+        <h2 id="para-titulo">Tu primer lugar <em>propio</em></h2>
+        <p>Si estás empezando a trabajar o se van a vivir juntos, aquí no tienes que amueblar desde cero. Llegas a descansar, cocinas lo tuyo y recibes visitas en tu propio espacio.</p>
+      </div>
+    </section>
+
+    <!-- 8 · Ubicación -->
+    <section class="ubicacion" id="ubicacion" aria-labelledby="ubicacion-titulo">
+      <div class="ubicacion__texto">
+        <h2 id="ubicacion-titulo" class="titulo-seccion">Ubicación</h2>
+        <address class="direccion">
+          C. Felipe Cortina 26, esquina con Otilio González<br>
+          Col. Primero de Mayo Sur, 94297 Boca del Río, Ver.
+        </address>
+        <ul class="cercania">
+          <li><b>1 cuadra</b><span>Rutas Carranza Puente y Carranza Sedena, que recorren la Av. Salvador Díaz Mirón</span></li>
+          <li><b>500 m</b><span>Cuartel militar La Boticaria</span></li>
+          <li><b>5 min</b><span>Plazas comerciales</span></li>
+        </ul>
+        <a class="boton boton--linea" href="https://maps.app.goo.gl/jR33NY1BKS1Bi7PE9" target="_blank" rel="noopener">Abrir en Google Maps
+          <svg class="flecha-icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+        </a>
+      </div>
+      <div class="mapa" data-revelar>
+        <iframe title="Mapa de la ubicación de Lofts Ámbar"
+                src="https://www.google.com/maps?q=19.1375804,-96.1259466&amp;z=17&amp;output=embed"
+                loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </section>
+
+    <!-- 9 · Agendar visita -->
+    <section class="visita" id="visita" aria-labelledby="visita-titulo">
+      <div class="visita__foto" aria-hidden="true">
+        <img src="img/renders/recamara-balcon.jpg" width="2458" height="1076" loading="lazy" alt="">
+      </div>
+      <div class="visita__interior">
+        <div class="visita__intro">
+          <h2 id="visita-titulo" class="titulo-seccion">Agenda una visita</h2>
+          <p>Déjanos tus datos y se abrirá WhatsApp con tu mensaje listo para enviar.</p>
+          <p class="visita__directo">¿Prefieres llamar? <a href="tel:+522291400145">229 140 0145</a></p>
+        </div>
+
+        <form class="formulario" id="form-visita" novalidate>
+          <div class="campo">
+            <label for="f-nombre">Nombre</label>
+            <input id="f-nombre" name="nombre" type="text" autocomplete="name" required aria-describedby="e-nombre">
+            <p class="campo__error" id="e-nombre" hidden>Escribe tu nombre.</p>
+          </div>
+          <div class="campo">
+            <label for="f-loft">Loft que te interesa</label>
+            <select id="f-loft" name="loft">
+              <option value="">Cualquiera</option>
+              <option value="Loft 1">Loft 1</option>
+              <option value="Loft 2">Loft 2</option>
+              <option value="Loft 3">Loft 3</option>
+              <option value="Loft 4">Loft 4</option>
+            </select>
+          </div>
+          <div class="campo-fila">
+            <div class="campo">
+              <label for="f-fecha">Fecha preferida</label>
+              <input id="f-fecha" name="fecha" type="date" required aria-describedby="e-fecha">
+              <p class="campo__error" id="e-fecha" hidden>Elige una fecha a partir de hoy.</p>
+            </div>
+            <fieldset class="campo campo--horario">
+              <legend>Horario</legend>
+              <div class="opciones">
+                <label class="opcion"><input type="radio" name="horario" value="mañana" checked> Mañana</label>
+                <label class="opcion"><input type="radio" name="horario" value="tarde"> Tarde</label>
+              </div>
+            </fieldset>
+          </div>
+          <div class="campo">
+            <label for="f-mensaje">Mensaje <span class="opcional">(opcional)</span></label>
+            <textarea id="f-mensaje" name="mensaje" rows="3"></textarea>
+          </div>
+          <button class="boton" type="submit">Enviar por WhatsApp
+            <svg class="flecha-icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+          <p class="formulario__estado" id="form-estado" role="status"></p>
+          <p class="nota">Esta página no guarda tus datos: solo arma el mensaje para WhatsApp.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- 10 · Preguntas frecuentes -->
+    <section class="faq" id="preguntas" aria-labelledby="faq-titulo">
+      <h2 id="faq-titulo" class="titulo-seccion">Preguntas frecuentes</h2>
+      <div class="faq__lista">
+        <details>
+          <summary>¿Cuándo estarán disponibles?</summary>
+          <p>Los lofts están por terminarse. Escríbenos y te avisamos en cuanto haya fecha de entrega.</p>
+        </details>
+        <details>
+          <summary>¿Qué incluye la renta?</summary>
+          <p>La renta incluye el mantenimiento. Agua, luz e internet se contratan y pagan aparte.</p>
+        </details>
+        <details>
+          <summary>¿Se entregan amueblados?</summary>
+          <p>Sí. Cada loft se entrega amueblado, con aire acondicionado y calentador de agua.</p>
+        </details>
+        <details>
+          <summary>¿Puedo vivir con mi mascota?</summary>
+          <p>Sí, se aceptan mascotas pequeñas.</p>
+        </details>
+        <details>
+          <summary>¿Hay estacionamiento?</summary>
+          <p>No, el edificio no cuenta con estacionamiento. Las rutas Carranza Puente y Carranza Sedena pasan a una cuadra.</p>
+        </details>
+        <details>
+          <summary>¿Qué necesito para rentar?</summary>
+          <p>Los requisitos de contrato están <span class="pendiente">por confirmar</span>. Pregúntanos por WhatsApp y te damos la información.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="pie__marca">
+      <img src="img/logos/logo-grupo-bravo-claro.png" width="720" height="148" loading="lazy" alt="Grupo Bravo, Desarrollos y Proyectos">
+      <p>Lofts Ámbar es un desarrollo de Grupo Bravo.</p>
+    </div>
+    <nav class="pie__enlaces" aria-label="Pie de página">
+      <a href="https://wa.me/522291400145" target="_blank" rel="noopener">WhatsApp 229 140 0145</a>
+      <a href="#visita">Agendar visita</a>
+      <a href="#inicio">Volver arriba</a>
+    </nav>
+    <p class="pie__legal">© <span id="anio">2026</span> Grupo Bravo · Aviso de privacidad <span class="pendiente">en preparación</span></p>
+  </footer>
+
+  <!-- Barra fija en celular -->
+  <div class="barra-movil" id="barra-movil" aria-hidden="true">
+    <a class="boton" href="#visita" tabindex="-1">Agendar visita</a>
+    <a class="circulo circulo--wa" href="https://wa.me/522291400145" target="_blank" rel="noopener" tabindex="-1" aria-label="Escribir por WhatsApp">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8.2 19z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-1 .8a4 4 0 0 1-2-2l.8-1-1-2z"/></svg>
+    </a>
+  </div>
+</body>
+</html>
